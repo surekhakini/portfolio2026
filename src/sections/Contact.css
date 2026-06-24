@@ -1,0 +1,122 @@
+.contact {
+  padding: var(--space-5xl) 0;
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--surface-border);
+}
+
+.contact__heading {
+  margin-top: var(--space-sm);
+  margin-bottom: var(--space-sm);
+  max-width: 600px;
+}
+
+.contact__subheading {
+  font-size: 1rem;
+  color: var(--text-tertiary);
+  margin-bottom: var(--space-4xl);
+  max-width: 480px;
+  line-height: 1.65;
+}
+
+.contact__layout {
+  display: flex;
+  max-width: 100%;
+}
+
+/* Info */
+.contact__info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.contact__links {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+}
+
+.contact__link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  background: var(--bg-tertiary);
+  border: 1px solid var(--surface-border);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+
+.contact__link:hover {
+  border-color: var(--accent-blue);
+  background: var(--accent-blue-dim);
+  transform: translateX(2px);
+}
+
+.contact__link-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  background: var(--surface-1);
+  color: var(--accent-blue);
+  border: 1px solid var(--surface-border);
+  flex-shrink: 0;
+}
+
+.contact__link-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.contact__link-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  line-height: 1;
+}
+
+.contact__link-value {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.contact__note {
+  padding: var(--space-md) var(--space-lg);
+  background: var(--bg-tertiary);
+  border-left: 2px solid var(--accent-purple);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.contact__note p {
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--text-tertiary);
+}
+
+/* Form Wrap */
+/* Form Wrap - removed, no longer used */
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact__links {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .contact__links {
+    grid-template-columns: 1fr;
+  }
+}

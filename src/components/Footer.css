@@ -1,0 +1,109 @@
+.footer {
+  border-top: 1px solid var(--surface-border);
+  padding: var(--space-2xl) 0;
+  background: var(--bg-primary);
+}
+
+.footer__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xl);
+}
+
+/* Left */
+.footer__left {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.footer__name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.footer__name:hover {
+  color: var(--accent-blue);
+}
+
+.footer__tagline {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+/* Center */
+.footer__copy {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+/* Right */
+.footer__right {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.footer__socials {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.footer__social {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  background: var(--surface-1);
+  border: 1px solid var(--surface-border);
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-fast);
+  text-decoration: none;
+}
+
+.footer__social:hover {
+  color: var(--text-primary);
+  border-color: var(--surface-border-hover);
+  background: var(--surface-2);
+}
+
+.footer__back-to-top {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  background: var(--surface-1);
+  border: 1px solid var(--surface-border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.footer__back-to-top:hover {
+  color: var(--text-primary);
+  border-color: var(--accent-blue);
+  color: var(--accent-blue);
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .footer__inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer__left {
+    align-items: center;
+  }
+}
