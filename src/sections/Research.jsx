@@ -9,7 +9,7 @@ const papers = [
     abstract: 'Developed HealthVerse, an intelligent healthcare mobile application that leverages real-time GPS tracking, geofencing-based safe zone monitoring, sensor-driven fall detection, medication reminders, and instant caregiver notifications to enhance the safety, independence, and overall well-being of elderly patients with Alzheimer’s disease and age-related cognitive impairments.',
     conference: 'Don Bosco Institute of Technology, Kurla (Computer Engineering Department)',
     year: '2026',
-    pdf: "research.pdf", // Replace with actual PDF URL when available (e.g. "/research/paper-1.pdf")
+    pdf: "/research.pdf", // Replace with actual PDF URL when available (e.g. "/research/paper-1.pdf")
   },
 ]
 

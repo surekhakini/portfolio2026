@@ -16,7 +16,7 @@ const projects = [
     github: 'https://github.com/surekhakini/events-BE.git',
     status: 'Live',
     layout: 'image-left',
-    screenshot: 'proj1.png',
+    screenshot: '/proj1.png',
   },
   {
     id: 2,
@@ -30,7 +30,7 @@ const projects = [
     demo: null,
     status: 'In Progress',
     layout: 'content-left',
-    screenshot: 'proj2.jpeg',
+    screenshot: '/proj2.jpeg',
   },
   {
     id: 3,
@@ -44,7 +44,7 @@ const projects = [
     github: 'https://github.com/surekhakini/elitehomes.git',
     status: 'Completed',
     layout: 'full-width',
-    screenshot: 'proj3.jpeg',
+    screenshot: '/proj3.jpeg',
   },
   {
     id: 4,
@@ -59,7 +59,7 @@ const projects = [
     demo: null,
     status: 'Completed',
     layout: 'content-left',
-    screenshot: 'proj4.jpeg',
+    screenshot: '/proj4.jpeg',
   },
   {
     id: 5,
@@ -74,7 +74,7 @@ const projects = [
     demo: null,
     status: 'Completed',
     layout: 'image-left',
-    screenshot: 'proj5.jpeg',
+    screenshot: '/proj5.jpeg',
   },
   {
     id: 6,
@@ -97,7 +97,7 @@ const projects = [
     demo: null,
     status: 'Completed',
     layout: 'content-left',
-    screenshot: 'proj6.jpeg',
+    screenshot: '/proj6.jpeg',
   },
   {
     id: 7,
@@ -112,7 +112,7 @@ const projects = [
     demo: null,
     status: 'Completed',
     layout: 'image-left',
-    screenshot: 'proj7.png',
+    screenshot: '/proj7.png',
   },
 ]
 
