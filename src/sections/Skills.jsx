@@ -37,9 +37,10 @@ const skillCategories = [
     category: 'Tools & Platforms',
     skills: [
       { name: 'Git & GitHub' },
-      { name: 'Linux / Bash' },
+      { name: 'Docker' },
       { name: 'Figma' },
       { name: 'VS Code' },
+      { name: 'Electron' },
     ],
   },
 ]
